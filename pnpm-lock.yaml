@@ -162,9 +162,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@twincat-ts/ads-client': github:twincat-ts/ads-client#b3a5e5b3915e7c9519bd4b305887d9151d9b7bab
-
 importers:
 
   .:
@@ -291,8 +288,8 @@ importers:
   packages/gateway:
     dependencies:
       '@twincat-ts/ads-client':
-        specifier: github:twincat-ts/ads-client#b3a5e5b3915e7c9519bd4b305887d9151d9b7bab
-        version: https://codeload.github.com/twincat-ts/ads-client/tar.gz/b3a5e5b3915e7c9519bd4b305887d9151d9b7bab
+        specifier: ^2.2.1
+        version: 2.2.1
       '@twincat-ts/protocol':
         specifier: workspace:*
         version: link:../protocol
@@ -1506,9 +1503,8 @@ packages:
   '@ts-morph/common@0.27.0':
     resolution: {integrity: sha512-Wf29UqxWDpc+i61k3oIOzcUfQt79PIT9y/MWfAGlrkjg6lBC1hwDECLXPVJAhWjiGbfBCxZd65F/LIZF3+jeJQ==}
 
-  '@twincat-ts/ads-client@https://codeload.github.com/twincat-ts/ads-client/tar.gz/b3a5e5b3915e7c9519bd4b305887d9151d9b7bab':
-    resolution: {gitHosted: true, integrity: sha512-1xmqvu8+SZ1ATfS8BeROQ3zQnR/ojJ2nOtQfUHDubBUPEMa1lpxMj3Z/zV1T4/3sGHm8KKfBcSIqzK4YbNbjMg==, tarball: https://codeload.github.com/twincat-ts/ads-client/tar.gz/b3a5e5b3915e7c9519bd4b305887d9151d9b7bab}
-    version: 2.2.1
+  '@twincat-ts/ads-client@2.2.1':
+    resolution: {integrity: sha512-mJ6qVV+U5ZAINkM+OPIqbd0zJcF3HIvV814rXMCh1LSVX/i5+UKsCxyqpggS5WlTDrVTEUjRLy7fivIuimJJwQ==}
 
   '@types/aria-query@5.0.4':
     resolution: {integrity: sha512-rfT93uj5s0PRL7EzccGMs3brplhcrghnDoV26NqKhCAS1hVo+WdNsPvE/yb6ilfr5hi2MEk6d5EWJTKdxg8jVw==}
@@ -4965,7 +4961,7 @@ snapshots:
       minimatch: 10.2.6
       path-browserify: 1.0.1
 
-  '@twincat-ts/ads-client@https://codeload.github.com/twincat-ts/ads-client/tar.gz/b3a5e5b3915e7c9519bd4b305887d9151d9b7bab':
+  '@twincat-ts/ads-client@2.2.1':
     dependencies:
       debug: 4.4.3
       iconv-lite: 0.7.3
