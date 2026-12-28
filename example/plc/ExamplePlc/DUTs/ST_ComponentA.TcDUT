@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ComponentA" Id="{f11b23bc-7975-4100-b69f-5fe76b4417ec}">
+    <Declaration><![CDATA[TYPE ST_ComponentA :
+STRUCT
+  {attribute 'MyCustomAttribbute1' := 'Custom Value'}
+  {attribute 'MyCustomAttribbute2' := 'Custom Value'}
+  TestBOOL : BOOL; // 1 byte
+  // 3 padding bytes inserted here to align the next REAL to 4 bytes
+  TestREAL : REAL; // 4 bytes
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

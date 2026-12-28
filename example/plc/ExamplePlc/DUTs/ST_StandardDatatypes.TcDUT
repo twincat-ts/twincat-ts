@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_StandardDatatypes" Id="{4bf01a14-a78a-46c8-8e8a-9a914c30e21e}">
+    <Declaration><![CDATA[{attribute 'MyAttributeOnType' := 'Super cool'}
+// Also a comment on a type
+TYPE ST_StandardDatatypes :
+STRUCT
+  {attribute 'AttrPragmaOnTestBOOL'}
+  TestBOOL : BOOL; // Test comment on BOOL type, variable TestBOOL;
+  {attribute 'AttrPragmaOnTestBYTE' := 'BYTEPragmaValue'}
+  TestBYTE : BYTE; // Test comment on BYTE type, variable TestBYTE;
+  {attribute 'AttrPragmaOnTestWORD' := 'WORDPragmaValue'}
+  TestWORD : WORD; // Test comment on WORD type, variable TestWORD;
+  {attribute 'AttrPragmaOnTestDWORD' := 'DWORDPragmaValue'}
+  TestDWORD : DWORD; // Test comment on DWORD type, variable TestDWORD;
+  {attribute 'AttrPragmaOnTestSINT' := 'SINTPragmaValue'}
+  TestSINT : SINT; // Test comment on SINT type, variable TestSINT;
+  {attribute 'AttrPragmaOnTestUSINT' := 'USINTPragmaValue'}
+  TestUSINT : USINT; // Test comment on USINT type, variable TestUSINT;
+  {attribute 'AttrPragmaOnTestINT' := 'INTPragmaValue'}
+  TestINT : INT; // Test comment on INT type, variable TestINT;
+  {attribute 'AttrPragmaOnTestUINT' := 'UINTPragmaValue'}
+  TestUINT : UINT; // Test comment on UINT type, variable TestUINT;
+  {attribute 'AttrPragmaOnTestDINT' := 'DINTPragmaValue'}
+  TestDINT : DINT; // Test comment on DINT type, variable TestDINT;
+  {attribute 'AttrPragmaOnTestUDINT' := 'UDINTPragmaValue'}
+  TestUDINT : UDINT; // Test comment on UDINT type, variable TestUDINT;
+  {attribute 'AttrPragmaOnTestREAL' := 'REALPragmaValue'}
+  TestREAL : REAL; // Test comment on REAL type, variable TestREAL;
+  {attribute 'AttrPragmaOnTestLREAL' := 'LREALPragmaValue'}
+  TestLREAL : LREAL; // Test comment on LREAL type, variable TestLREAL;
+  {attribute 'AttrPragmaOnTestSTRING' := 'STRINGPragmaValue'}
+  TestSTRING : STRING; // Test comment on STRING type, variable TestSTRING;
+  {attribute 'AttrPragmaOnTestTIME' := 'TIMEPragmaValue'}
+  TestTIME : TIME; // Test comment on TIME type, variable TestTIME;
+  {attribute 'AttrPragmaOnTestTOD' := 'TODPragmaValue'}
+  TestTOD : TOD; // Test comment on TOD type, variable TestTOD;
+  {attribute 'AttrPragmaOnTestDATE' := 'DATEPragmaValue'}
+  TestDATE : DATE; // Test comment on DATE type, variable TestDATE;
+  {attribute 'AttrPragmaOnTestDT' := 'DTPragmaValue'}
+  TestDT : DT; // Test comment on DT type, variable TestDT;
+
+  TestBIT : BIT;
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

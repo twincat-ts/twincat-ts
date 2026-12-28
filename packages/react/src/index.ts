@@ -1,0 +1,13 @@
+export { ArrayNode } from "./nodes/array-node.ts";
+export { createRoot, type PlcRoot, type RootDescriptor } from "./nodes/create-root.ts";
+export { LeafNode } from "./nodes/leaf-node.ts";
+export { carriesAttribute, NodeBase } from "./nodes/node-base.ts";
+export { StructNode } from "./nodes/struct-node.ts";
+export { connect, type ConnectOptions, PlcConnection, type TransportOptions } from "./react/connect.ts";
+export { observe } from "./react/observe.ts";
+export { type PlcConnectionView, usePlcConnection } from "./react/use-plc-connection.ts";
+export type { PathUnreadable } from "./store/path-atom.ts";
+export type { PlcRunState } from "./store/plc-store.ts";
+export { ConnectionState } from "./transport/connection-state.ts";
+export type { GatewaySocketOptions, WebSocketLike } from "./transport/gateway-socket.ts";
+export type { Transport } from "./transport/transport.ts";

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Bits" Id="{b8c38ab5-1db1-418d-8c66-7a6234516964}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Layout'}
+// Adjacent BITs share bytes; a BOOL or BYTE ends the run.
+TYPE ST_Bits :
+STRUCT
+  {attribute 'hmiEditable'}
+  Bit0 : BIT; // Byte 0, bit 0
+  Bit1 : BIT;
+  Bit2 : BIT;
+  Bit3 : BIT;
+  Bit4 : BIT;
+  Bit5 : BIT;
+  Bit6 : BIT;
+  Bit7 : BIT; // Byte 0, bit 7
+  {attribute 'displayName' := 'Ninth bit'}
+  Bit8 : BIT; // Crosses into byte 1
+  Bit9 : BIT;
+
+  Separator : BYTE; // Ends the first run of bits
+
+  Bit10 : BIT; // Starts a new byte
+  Bit11 : BIT;
+  Bit12 : BIT;
+
+  Flag : BOOL; // A full byte, unlike BIT
+
+  Bit13 : BIT; // A lone bit after a BOOL
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

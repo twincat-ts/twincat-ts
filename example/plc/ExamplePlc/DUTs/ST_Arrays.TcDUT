@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Arrays" Id="{67c1a8ee-2052-4889-90e3-61b4ce3c3f2a}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Arrays'}
+// Array shapes the codec must walk: nested, multi-dimensional and offset.
+TYPE ST_Arrays :
+STRUCT
+  {attribute 'hmiEditable'}
+  Bools : ARRAY[0..9] OF BOOL; // One byte per element
+  {attribute 'maxLength' := '20'}
+  Strings : ARRAY[0..3] OF STRING(20); // 21-byte stride
+  Nested : ARRAY[0..2] OF ARRAY[0..3] OF INT; // Array of arrays
+  NestedOffset : ARRAY[-1..1] OF ARRAY[1..2] OF WORD; // Array of arrays, both bounds non-zero
+  Negative : ARRAY[-5..5] OF DINT; // Negative lower bound
+  Grid : ARRAY[1..2, -1..1, 3..4] OF INT; // Three dimensions, all lower bounds non-zero
+  BoolGrid : ARRAY[1..3, 1..3] OF BOOL;
+  Structs : ARRAY[-2..2] OF ST_ComponentA; // Structs with a negative lower bound
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

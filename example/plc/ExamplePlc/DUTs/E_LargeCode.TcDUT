@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_LargeCode" Id="{a8da26b9-86b6-4055-acd4-92b39620d45b}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'hmiGroup' := 'Enums'}
+// Enum on a 64-bit LINT base type, with values beyond double precision.
+TYPE E_LargeCode :
+(
+  Negative := -1,
+  Zero := 0,
+  AboveDoublePrecision := 9007199254740993, // 2^53 + 1
+  LintMax := 9223372036854775807 // LINT maximum
+) LINT;
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

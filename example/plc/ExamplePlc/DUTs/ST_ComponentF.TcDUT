@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ComponentF" Id="{96ddf98b-269c-4377-a042-d98872bc8701}">
+    <Declaration><![CDATA[TYPE ST_ComponentF :
+STRUCT
+  PointerToStruct : POINTER TO ST_ComponentB;
+  ReferenceToStruct : REFERENCE TO ST_ComponentB;
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="U_Register" Id="{1569889d-612f-492f-9420-e9c2bacea1bb}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Diagnostics'}
+// One 4-byte register seen as raw bits, a float, bytes or words.
+TYPE U_Register :
+UNION
+  {attribute 'displayFormat' := 'hex'}
+  Raw : DWORD; // Whole register
+  {attribute 'unit' := 'V'}
+  Value : REAL; // Same bytes read as a float
+  Bytes : ARRAY[0..3] OF BYTE; // Byte 0 is the least significant
+  Words : ARRAY[0..1] OF WORD; // Word 0 is the least significant
+  {attribute 'hmiReadOnly'}
+  Low : WORD; // Shorter than the union, overlaps the low half of Raw
+END_UNION
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

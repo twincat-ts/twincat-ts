@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="T_Vector3" Id="{4b8d7caf-c934-4e55-af67-284a678f888c}">
+    <Declaration><![CDATA[{attribute 'unit' := 'mm'}
+// Alias of an array: X, Y and Z.
+TYPE T_Vector3 : ARRAY[0..2] OF LREAL;
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

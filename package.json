@@ -1,0 +1,36 @@
+{
+  "name": "twincat-ts-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Workspace root for the twincat-ts packages. twincat-ts is an independent community project. It is not affiliated with, endorsed by, or supported by Beckhoff Automation. TwinCAT® is a registered trademark of Beckhoff Automation GmbH.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.15.0",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "dev": "pnpm run \"/^dev:(gateway|ui)$/\"",
+    "dev:mqtt": "pnpm run \"/^dev:(mqtt-gateway|ui)$/\"",
+    "dev:gateway": "node packages/gateway/src/main.ts example/hmi/gateway.config.json --watch-layout",
+    "dev:mqtt-gateway": "node packages/gateway/src/main.ts example/hmi/gateway.mqtt.config.json --watch-layout",
+    "dev:ui": "pnpm --filter @twincat-ts/example-hmi dev",
+    "build": "tsdown",
+    "typecheck": "pnpm -r --no-bail --include-workspace-root exec tsc -p tsconfig.json",
+    "lint": "eslint . --max-warnings 0",
+    "test": "vitest run",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "eslint": "^10.13.0",
+    "mermaid": "^11.0.0",
+    "tsdown": "^0.23.13",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.1",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17",
+    "vitest": "^5.0.5"
+  }
+}

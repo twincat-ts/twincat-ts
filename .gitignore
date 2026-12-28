@@ -1,0 +1,16 @@
+node_modules/
+dist/
+docs/.vitepress/cache/
+example/scripts/.venv/
+.vs/
+_Boot/
+_CompileInfo/
+_Libraries/
+*.tsproj.bak
+*.~u
+*.suo
+*.tclrs
+.crossnote/
+__pycache__/
+CLAUDE.local.md
+.ruff_cache/

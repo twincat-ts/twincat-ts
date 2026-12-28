@@ -1,0 +1,10 @@
+{
+  "target": { "name": "PLC", "amsNetId": "15.15.15.15.1.1", "adsPort": 851 },
+  "transport": "mqtt",
+  "mqtt": {
+    "brokerUrl": "mqtt://127.0.0.1:1884",
+    "localAmsNetId": "192.168.1.100.1.26",
+    "localAdsPort": 32026
+  },
+  "layoutPath": "example-plc/layout.ts"
+}

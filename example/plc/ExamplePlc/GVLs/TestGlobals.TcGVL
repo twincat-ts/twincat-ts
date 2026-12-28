@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="TestGlobals" Id="{e676b756-cc14-4683-b498-869e0ddfa488}">
+    <Declaration><![CDATA[{attribute 'linkalways'}
+{attribute 'qualified_only'}
+VAR_GLOBAL
+  TestComponentA : ST_ComponentA;
+  TestComponentB : ST_ComponentB;
+  TestComponentC : ST_ComponentC;
+  TestComponentD : ST_ComponentD;
+  TestComponentE : ST_ComponentE;
+  TestComponentF : ST_ComponentF;
+  TestStandardDatatypes : ST_StandardDatatypes;
+
+  {attribute 'hmiReadOnly'}
+  TestUnion : U_Register; // UNION at the top level
+  TestBits : ST_Bits;
+  TestLongDatatypes : ST_LongDatatypes;
+  TestStrings : ST_Strings;
+  {attribute 'hmiGroup' := 'Layout'}
+  TestPacked : ST_Packed; // pack_mode 1
+  TestAliases : ST_Aliases;
+  TestSubranges : ST_Subranges;
+  TestArrays : ST_Arrays;
+  TestShadowedNames : ST_ShadowedNames;
+  lastUpdate : DINT;
+
+  TestColor : E_Color; // INT base
+  TestDirection : E_Direction; // SINT base
+  TestMode : E_Mode; // BYTE base
+  TestSampleInstance : E_ChooseSampleInstance; // UDINT base
+  TestLargeCode : E_LargeCode; // LINT base
+END_VAR
+]]></Declaration>
+  </GVL>
+</TcPlcObject>

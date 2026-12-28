@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>twincat-ts demo</title>
+    <script>
+      // Draws the saved scheme before the app loads, so a dark page never flashes white. The key and the rules match ThemeProvider, which takes over once it mounts.
+      (() => {
+        let theme = "system";
+        try {
+          const saved = window.localStorage.getItem("twincat-ts-demo-theme");
+          if (saved === "light" || saved === "dark" || saved === "system") {
+            theme = saved;
+          }
+        } catch {
+          // Storage that can't be read costs only the saved choice.
+        }
+
+        const dark = theme === "dark" || (theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.add(dark ? "dark" : "light");
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

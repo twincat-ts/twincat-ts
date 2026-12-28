@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ComponentC" Id="{c2259926-ab20-478d-b283-ea51e4a75f91}">
+    <Declaration><![CDATA[TYPE ST_ComponentC EXTENDS ST_ComponentA :
+STRUCT
+  TestA : INT;
+  TestB : ULINT;
+  TestC : BOOL;
+  TestD : ST_ComponentB;
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

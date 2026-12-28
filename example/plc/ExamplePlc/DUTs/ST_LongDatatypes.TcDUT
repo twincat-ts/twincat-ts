@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_LongDatatypes" Id="{72eb7e00-7510-460a-8515-8fdcd3ea1893}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Datatypes'}
+{attribute 'bigint'}
+// Every 64-bit type that maps to bigint.
+TYPE ST_LongDatatypes :
+STRUCT
+  {attribute 'AttrPragmaOnTestLINT' := 'LINTPragmaValue'}
+  TestLINT : LINT; // Signed 64-bit integer
+  {attribute 'AttrPragmaOnTestULINT' := 'ULINTPragmaValue'}
+  TestULINT : ULINT; // Unsigned 64-bit integer
+  {attribute 'AttrPragmaOnTestLWORD' := 'LWORDPragmaValue'}
+  TestLWORD : LWORD; // 64-bit bit string
+  {attribute 'AttrPragmaOnTestLTIME'}
+  TestLTIME : LTIME; // Duration in nanoseconds
+  {attribute 'AttrPragmaOnTestLDATE'}
+  TestLDATE : LDATE; // Date in nanoseconds since 1970
+  {attribute 'AttrPragmaOnTestLDT'}
+  TestLDT : LDT; // Date and time in nanoseconds since 1970
+  {attribute 'AttrPragmaOnTestLTOD'}
+  TestLTOD : LTOD; // Time of day in nanoseconds
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ComponentD" Id="{bf9c0e0a-255f-4ada-949c-19b5e8168b77}">
+    <Declaration><![CDATA[TYPE ST_ComponentD :
+STRUCT
+  TestINT : INT;
+  TestLREAL : LREAL;
+  TestArrayDINT : ARRAY[0..6] OF DINT;
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

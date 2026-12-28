@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="T_Name" Id="{0a5d199d-8976-4cf4-b14a-bda7488ca15c}">
+    <Declaration><![CDATA[{attribute 'maxLength' := '32'}
+// Alias of a sized string.
+TYPE T_Name : STRING(32);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

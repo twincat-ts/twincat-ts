@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Subranges" Id="{c19bdd85-c709-4d2f-af15-2ebcabf4abb9}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Subranges'}
+// Integer members limited to a range, inline or through an alias.
+TYPE ST_Subranges :
+STRUCT
+  {attribute 'hmiEditable'}
+  Percent : T_Percent; // Subrange alias, INT(0..100)
+  {attribute 'displayName' := 'Gear'}
+  Gear : USINT(1..6) := 1; // Starts inside the range
+  Offset : SINT(-10..10); // Range around zero
+  Level : DINT(-100000..100000);
+  Ticks : UDINT(0..4000000000); // Upper bound above the DINT range
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

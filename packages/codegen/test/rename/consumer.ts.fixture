@@ -1,0 +1,24 @@
+// A page's view of ST_ComponentB through the generated tree and types. Lines that use
+// fActualSpeed end in `// renamed`, and only those may fail once the PLC renames it.
+import { PLC } from "./index.ts";
+import type { ST_ComponentB } from "./types.ts";
+
+const component = PLC.TestGlobals.TestComponentB;
+
+export const active: boolean | undefined = component.bActive.use();
+export const subReal: number | undefined = component.stSub.TestREAL.use();
+export const speed: number | undefined = component.fActualSpeed.use(); // renamed
+export const speedPath: string = component.fActualSpeed.path; // renamed
+
+export function speedOf(value: ST_ComponentB): number {
+  return value.fActualSpeed; // renamed
+}
+
+export function isMoving(value: ST_ComponentB): boolean {
+  return value.bActive && value.stSub.TestBOOL;
+}
+
+export async function stop(): Promise<void> {
+  await component.fActualSpeed.set(0); // renamed
+  await component.bActive.set(false);
+}

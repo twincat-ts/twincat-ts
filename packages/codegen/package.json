@@ -1,0 +1,45 @@
+{
+  "name": "@twincat-ts/codegen",
+  "version": "0.0.0",
+  "description": "Generates typed TypeScript from a TwinCAT .tmc file. twincat-ts is an independent community project. It is not affiliated with, endorsed by, or supported by Beckhoff Automation. TwinCAT® is a registered trademark of Beckhoff Automation GmbH.",
+  "license": "MIT",
+  "homepage": "https://github.com/twincat-ts/twincat-ts#readme",
+  "bugs": "https://github.com/twincat-ts/twincat-ts/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/twincat-ts/twincat-ts.git",
+    "directory": "packages/codegen"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "twincat-ts": "./src/cli.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "bin": {
+      "twincat-ts": "./dist/cli.js"
+    }
+  },
+  "scripts": {
+    "golden:update": "node test/golden/update-golden.ts"
+  },
+  "dependencies": {
+    "@twincat-ts/protocol": "workspace:*",
+    "fast-xml-parser": "^5.11.2"
+  },
+  "engines": {
+    "node": ">=24.2"
+  }
+}

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Aliases" Id="{65ac2c7a-ece5-4073-83fc-f47bf40522a8}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Aliases'}
+// Members typed by alias types.
+TYPE ST_Aliases :
+STRUCT
+  {attribute 'displayName' := 'Feed speed'}
+  Speed : T_Speed; // Alias of LREAL
+  Name : T_Name; // Alias of STRING(32)
+  {attribute 'hmiReadOnly'}
+  Position : T_Vector3; // Alias of ARRAY[0..2] OF LREAL
+  Speeds : ARRAY[1..3] OF T_Speed; // Array of an alias
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

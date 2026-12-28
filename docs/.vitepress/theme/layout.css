@@ -1,0 +1,35 @@
+/* Tables and code use the width a wide screen has. Text keeps a line length that reads well. */
+:root {
+  --vp-sidebar-width: 264px;
+  --vp-layout-max-width: 1680px;
+}
+
+.VPDoc.VPDoc .container,
+.VPDoc.VPDoc .content {
+  max-width: none;
+}
+
+.VPDoc.VPDoc.has-aside .content-container {
+  max-width: 1040px;
+}
+
+.vp-doc p,
+.vp-doc li,
+.vp-doc blockquote {
+  max-width: 46rem;
+}
+
+.vp-doc table code {
+  white-space: nowrap;
+}
+
+.VPHero .heading .text {
+  max-width: none;
+}
+
+/* Below this width a table needs the room more than the page outline does. */
+@media (max-width: 1439px) {
+  .VPDoc.VPDoc .aside {
+    display: none;
+  }
+}

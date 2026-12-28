@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM"],
+    "allowJs": true,
+    "checkJs": true
+  },
+  "include": ["eslint.config.js", "tsdown.config.ts", "vitest.config.ts", "example/scripts/clients"]
+}

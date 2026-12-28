@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ComponentB" Id="{cde5c8cd-060c-4c8a-8d67-a455aeec46aa}">
+    <Declaration><![CDATA[TYPE ST_ComponentB :
+STRUCT
+  bActive : BOOL; // 1 byte
+  // 3 padding bytes inserted here to align the next nested struct
+  stSub : ST_ComponentA;
+  fActualSpeed : REAL; // 4 bytes
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

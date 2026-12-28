@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{9cb4c2a8-565c-4d07-a27a-f9b9271d1bcd}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+  X : FB_Axis;
+  MyNewTest17 : UDINT;
+
+  i : UDINT;
+
+  {attribute 'hmiGroup' := 'Motion'}
+  LinearAxis : FB_LinearAxis; // Instance of an FB that EXTENDS FB_Axis
+  {attribute 'hmiEditable'}
+  Enabled : BOOL; // Program-level BOOL
+  Speed : T_Speed := 250.0; // Alias at program level, with an initial value
+  {attribute 'maxLength' := '40'}
+  Label : STRING(40) := 'Smoke test';
+  Counter : LINT; // 64-bit counter
+  Uptime : LTIME;
+  Mode : E_Mode := E_Mode.Auto; // Enum with an initial value
+  Direction : E_Direction;
+  Registers : ARRAY[0..1] OF U_Register; // Array of unions
+  Matrix : ARRAY[1..3, 1..3] OF LREAL; // Two dimensions starting at 1
+  Recipe : ST_ComponentD; // Struct at program level
+  Bits : ST_Bits; // BIT runs inside a program
+  CyclePointer : POINTER TO UDINT; // Points at i, set every cycle
+  RecipePointer : POINTER TO ST_ComponentD; // Points at Recipe, set every cycle
+  CycleReference : REFERENCE TO UDINT; // Refers to i, set every cycle
+  ComponentReference : REFERENCE TO ST_ComponentB; // Refers to TestGlobals.TestComponentB, set every cycle
+  SetReference : BOOL; // While TRUE, TestGlobals.TestComponentF.ReferenceToStruct refers to TestGlobals.TestComponentB; otherwise it is unset
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[i := i + 1;
+
+CyclePointer := ADR(i);
+RecipePointer := ADR(Recipe);
+CycleReference REF= i;
+ComponentReference REF= TestGlobals.TestComponentB;
+
+IF SetReference THEN
+  TestGlobals.TestComponentF.ReferenceToStruct REF= TestGlobals.TestComponentB;
+ELSE
+  TestGlobals.TestComponentF.ReferenceToStruct REF= 0;
+END_IF
+
+X();
+LinearAxis();
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

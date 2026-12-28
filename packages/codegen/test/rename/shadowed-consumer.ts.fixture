@@ -1,0 +1,25 @@
+// A page's view of members the node API shadows, reached through `member`. Only the
+// line ending in `// unknown` may fail, because no member of that name exists.
+import type { LeafNode } from "@twincat-ts/react";
+
+import { PLC } from "./index.ts";
+import type { ST_ShadowedNames } from "./types.ts";
+
+/** `true` when `A` and `B` are the same type, `false` otherwise. */
+type Equal<A, B> = (<V>() => V extends A ? 1 : 2) extends <V>() => V extends B ? 1 : 2 ? true : false;
+
+const shadowedNames = PLC.TestGlobals.TestShadowedNames;
+const shadowedMember = shadowedNames.member("value");
+const visibleMember = shadowedNames.member("Count");
+const shadowedSymbol = PLC.TestGlobals.member("lastUpdate");
+
+export const memberIsLeaf: Equal<typeof shadowedMember, LeafNode<number>> = true;
+export const visibleIsLeaf: Equal<typeof visibleMember, LeafNode<number>> = true;
+export const visibleIsProperty: Equal<typeof visibleMember, typeof shadowedNames.Count> = true;
+export const symbolIsLeaf: Equal<typeof shadowedSymbol, LeafNode<number>> = true;
+export const valueIsNodeApi: Equal<typeof shadowedNames.value, ST_ShadowedNames | undefined> = true;
+export const lastUpdateIsNodeApi: Equal<typeof PLC.TestGlobals.lastUpdate, { at: number; current: boolean } | undefined> = true;
+
+export const shadowedValue: number | undefined = shadowedMember.use();
+
+export const missing = shadowedNames.member("nope"); // unknown

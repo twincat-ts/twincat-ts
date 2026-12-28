@@ -1,0 +1,10 @@
+{
+  "target": { "amsNetId": "15.15.15.15.1.1", "adsPort": 851 },
+  "layoutPath": "src/generated/plc/layout.ts",
+  "transport": "mqtt",
+  "mqtt": {
+    "brokerUrl": "mqtt://127.0.0.1:1884",
+    "localAmsNetId": "192.168.1.100.1.27",
+    "localAdsPort": 32027
+  }
+}

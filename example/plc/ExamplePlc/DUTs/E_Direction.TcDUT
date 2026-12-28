@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_Direction" Id="{7be8ca44-3951-4e50-97cf-c6e87c08ec1c}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'hmiGroup' := 'Enums'}
+// Signed enum on a SINT base type.
+TYPE E_Direction :
+(
+  Reverse := -1, // Negative value
+  Stop := 0,
+  Forward := 1
+) SINT;
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

@@ -1,0 +1,47 @@
+{
+  "name": "@twincat-ts/gateway",
+  "version": "0.0.0",
+  "description": "Node gateway that bridges browser clients to TwinCAT PLC symbols over ADS. twincat-ts is an independent community project. It is not affiliated with, endorsed by, or supported by Beckhoff Automation. TwinCAT® is a registered trademark of Beckhoff Automation GmbH.",
+  "license": "MIT",
+  "homepage": "https://github.com/twincat-ts/twincat-ts#readme",
+  "bugs": "https://github.com/twincat-ts/twincat-ts/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/twincat-ts/twincat-ts.git",
+    "directory": "packages/gateway"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "twincat-ts-gateway": "./src/main.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "bin": {
+      "twincat-ts-gateway": "./dist/main.js"
+    }
+  },
+  "dependencies": {
+    "@twincat-ts/protocol": "workspace:*",
+    "@twincat-ts/ads-client": "^2.2.1",
+    "mqtt": "^5.16.1",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.2"
+  },
+  "engines": {
+    "node": ">=24.2"
+  }
+}

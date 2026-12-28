@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="T_Speed" Id="{dd1cadbf-d0ac-4317-be27-dabbe55724ce}">
+    <Declaration><![CDATA[{attribute 'unit' := 'mm/s'}
+{attribute 'hmiEditable'}
+// Alias of a scalar type.
+TYPE T_Speed : LREAL;
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

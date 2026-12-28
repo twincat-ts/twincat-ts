@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Strings" Id="{cd332a36-0dd9-422f-b97d-821c2e307c9a}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Datatypes'}
+// Strings of several lengths; each takes its length plus one terminator byte.
+TYPE ST_Strings :
+STRUCT
+  {attribute 'hmiEditable'}
+  Length1 : STRING(1); // Shortest legal string
+  {attribute 'maxLength' := '10'}
+  Length10 : STRING(10);
+  Length81 : STRING(81); // One past the default length
+  Length255 : STRING(255);
+  Length1000 : STRING(1000); // Length past 255
+  DefaultLength : STRING; // Length 80
+  Utf8Alias : T_Utf8Name := 'é€'; // Windows-1252: TwinCAT ignores TcEncoding on a type
+  {attribute 'TcEncoding' := 'UTF-8'}
+  Utf8Member : STRING(20) := '$C3$A9$E2$82$AC'; // UTF-8 through the member's pragma, start value 'é€' as escaped bytes
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

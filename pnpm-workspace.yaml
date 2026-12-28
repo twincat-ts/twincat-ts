@@ -1,0 +1,10 @@
+packages:
+  - packages/*
+  - example/hmi
+# Until @twincat-ts/ads-client is on npm, it comes from its repository, where its prepare script compiles it.
+overrides:
+  "@twincat-ts/ads-client": github:twincat-ts/ads-client#b3a5e5b3915e7c9519bd4b305887d9151d9b7bab
+# VitePress brings an esbuild whose install script only speeds up its own start.
+allowBuilds:
+  esbuild: false
+  "@twincat-ts/ads-client@https://codeload.github.com/twincat-ts/ads-client/tar.gz/b3a5e5b3915e7c9519bd4b305887d9151d9b7bab": true

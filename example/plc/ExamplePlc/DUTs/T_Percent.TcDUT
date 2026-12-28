@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="T_Percent" Id="{5deb36f0-c426-45db-b4c7-284b1a442cc9}">
+    <Declaration><![CDATA[{attribute 'unit' := '%'}
+// Subrange alias: an INT limited to 0 through 100.
+TYPE T_Percent : INT(0..100);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

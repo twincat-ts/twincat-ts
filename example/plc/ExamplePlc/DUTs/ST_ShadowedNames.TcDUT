@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_ShadowedNames" Id="{3976b6ef-f3fb-49bf-a2c9-7b4422ddc887}">
+    <Declaration><![CDATA[{attribute 'hmiGroup' := 'Names'}
+// Members spelled like properties of the generated node API.
+TYPE ST_ShadowedNames :
+STRUCT
+  {attribute 'displayName' := 'Value'}
+  value : DINT; // Same spelling as the node API's value property
+  {attribute 'hmiEditable'}
+  Count : UINT; // Ordinary member beside the shadowed one
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

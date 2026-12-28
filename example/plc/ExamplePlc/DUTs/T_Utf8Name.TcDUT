@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="T_Utf8Name" Id="{129332cb-1be9-4e8b-8472-9620a937e145}">
+    <Declaration><![CDATA[{attribute 'TcEncoding' := 'UTF-8'}
+// Alias of a sized string that holds UTF-8 bytes.
+TYPE T_Utf8Name : STRING(20);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

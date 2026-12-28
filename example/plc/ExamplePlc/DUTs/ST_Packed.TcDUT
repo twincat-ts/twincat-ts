@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Packed" Id="{d3159de9-bc02-45cc-b0ef-1d3f3baf420b}">
+    <Declaration><![CDATA[{attribute 'pack_mode' := '1'}
+{attribute 'hmiGroup' := 'Layout'}
+// Byte-packed: members sit back to back with no padding.
+TYPE ST_Packed :
+STRUCT
+  Flag : BOOL; // Offset 0
+  {attribute 'hmiReadOnly'}
+  Count : DWORD; // Offset 1 here, 4 under default packing
+  {attribute 'unit' := 'mm'}
+  Length : LREAL; // Offset 5 here, 8 under default packing
+  Code : WORD; // Offset 13
+  Nested : ST_ComponentA; // Keeps its own default packing inside
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

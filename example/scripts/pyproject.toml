@@ -1,0 +1,37 @@
+[project]
+name = "build-example"
+version = "0.1.0"
+description = "Internal helper for twincat-ts that builds the example TwinCAT project and runs it on a PLC. twincat-ts is an independent community project, not affiliated with or endorsed by Beckhoff Automation."
+requires-python = ">=3.14"
+dependencies = [
+    "pyads>=3.6.0",
+    "pytwincat @ git+https://github.com/NathanRWoodward/pytwincat@bf56a9493e5e441f963c56132ffc06bb9119f08a",
+]
+
+[project.scripts]
+build-example = "build_example.build:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/build_example"]
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.ruff]
+src = ["src"]
+line-length = 200
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.isort]
+lines-between-types = 0
+lines-after-imports = 2
+combine-as-imports = true
