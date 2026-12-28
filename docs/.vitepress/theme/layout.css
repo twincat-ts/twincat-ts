@@ -26,6 +26,9 @@
 .VPHero .heading .text {
   max-width: none;
 }
+.VPHero .tagline{
+  white-space: nowrap;
+}
 
 /* Below this width a table needs the room more than the page outline does. */
 @media (max-width: 1439px) {
