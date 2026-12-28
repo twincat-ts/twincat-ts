@@ -3,6 +3,8 @@ import { withMermaid } from "vitepress-plugin-mermaid";
 export default withMermaid({
   title: "twincat-ts",
   description: "Build TwinCAT HMIs in TypeScript, with the PLC's own symbols as typed, live objects.",
+  // GitHub Pages serves the site in a folder named after the repository.
+  base: "/twincat-ts/",
   cleanUrls: true,
   // Mermaid's own dependencies are CommonJS, which the dev server serves only when it bundles them with it.
   vite: { optimizeDeps: { include: ["mermaid"] } },
