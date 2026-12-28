@@ -5,7 +5,7 @@ description = "Internal helper for twincat-ts that builds the example TwinCAT pr
 requires-python = ">=3.14"
 dependencies = [
     "pyads>=3.6.0",
-    "pytwincat @ git+https://github.com/NathanRWoodward/pytwincat@bf56a9493e5e441f963c56132ffc06bb9119f08a",
+    "pytwincat @ git+https://github.com/twincat-ts/pytwincat@1ad78feacefa5191778cadcb68840fdc921af674",
 ]
 
 [project.scripts]

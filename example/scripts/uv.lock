@@ -19,7 +19,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pyads", specifier = ">=3.6.0" },
-    { name = "pytwincat", git = "https://github.com/NathanRWoodward/pytwincat?rev=bf56a9493e5e441f963c56132ffc06bb9119f08a" },
+    { name = "pytwincat", git = "https://github.com/twincat-ts/pytwincat?rev=1ad78feacefa5191778cadcb68840fdc921af674" },
 ]
 
 [package.metadata.requires-dev]
@@ -117,7 +117,7 @@ wheels = [
 [[package]]
 name = "pytwincat"
 version = "0.1.0"
-source = { git = "https://github.com/NathanRWoodward/pytwincat?rev=bf56a9493e5e441f963c56132ffc06bb9119f08a#bf56a9493e5e441f963c56132ffc06bb9119f08a" }
+source = { git = "https://github.com/twincat-ts/pytwincat?rev=1ad78feacefa5191778cadcb68840fdc921af674#1ad78feacefa5191778cadcb68840fdc921af674" }
 dependencies = [
     { name = "comtypes" },
     { name = "loguru" },

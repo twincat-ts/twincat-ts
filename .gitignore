@@ -14,3 +14,6 @@ _Libraries/
 __pycache__/
 CLAUDE.local.md
 .ruff_cache/
+
+# Written by example/scripts.
+logs/
