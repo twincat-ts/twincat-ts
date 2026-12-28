@@ -49,9 +49,6 @@ It needs `example/plc/Example.sln` running on a PLC. [Run the example](docs/exam
 
 ## Use it in your project
 
-> [!NOTE]
-> The packages aren't on npm yet.
-
 You need Node 24.2 or later, a TwinCAT 3 PLC project, and a React project built with Vite.
 
 ```sh
