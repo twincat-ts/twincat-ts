@@ -1,6 +1,6 @@
 {
   "name": "@twincat-ts/react",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "MobX client store and React bindings for live TwinCAT PLC symbols. twincat-ts is an independent community project. It is not affiliated with, endorsed by, or supported by Beckhoff Automation. TwinCAT® is a registered trademark of Beckhoff Automation GmbH.",
   "license": "MIT",
   "homepage": "https://github.com/twincat-ts/twincat-ts#readme",
