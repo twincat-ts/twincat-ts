@@ -46,7 +46,7 @@ After a change to the PLC project, run `pnpm --filter @twincat-ts/example-hmi ge
 
 ## Tools for the example PLC
 
-`example/scripts` builds the example PLC project and runs it on a PLC without opening XAE by hand. It needs Windows with TwinCAT 3 XAE, and [uv](https://docs.astral.sh/uv/). It uses [pytwincat](https://github.com/twincat-ts/pytwincat), pinned to a commit in `pyproject.toml`.
+`example/scripts` builds the example PLC project and runs it on a PLC without opening XAE by hand. It needs Windows with TwinCAT 3 XAE, and [uv](https://docs.astral.sh/uv/). It uses [pytwincat](https://github.com/twincat-ts/pytwincat), pinned to a version in `pyproject.toml`.
 
 | Command, from the root | Does |
 |---|---|

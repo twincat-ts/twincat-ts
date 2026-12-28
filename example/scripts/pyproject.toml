@@ -5,7 +5,7 @@ description = "Internal helper for twincat-ts that builds the example TwinCAT pr
 requires-python = ">=3.14"
 dependencies = [
     "pyads>=3.6.0",
-    "pytwincat @ git+https://github.com/twincat-ts/pytwincat@1ad78feacefa5191778cadcb68840fdc921af674",
+    "pytwincat==0.1.0",
 ]
 
 [project.scripts]
@@ -14,9 +14,6 @@ build-example = "build_example.build:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
-
-[tool.hatch.metadata]
-allow-direct-references = true
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/build_example"]

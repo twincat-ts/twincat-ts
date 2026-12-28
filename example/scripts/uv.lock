@@ -19,7 +19,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pyads", specifier = ">=3.6.0" },
-    { name = "pytwincat", git = "https://github.com/twincat-ts/pytwincat?rev=1ad78feacefa5191778cadcb68840fdc921af674" },
+    { name = "pytwincat", specifier = "==0.1.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -117,13 +117,17 @@ wheels = [
 [[package]]
 name = "pytwincat"
 version = "0.1.0"
-source = { git = "https://github.com/twincat-ts/pytwincat?rev=1ad78feacefa5191778cadcb68840fdc921af674#1ad78feacefa5191778cadcb68840fdc921af674" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "comtypes" },
     { name = "loguru" },
     { name = "loguru-logging-intercept" },
     { name = "pyads" },
     { name = "rich" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/da/1c/7fb18812d0fa3997bf029b95575db0c858170b51e95a4c299e14e5bee4a6/pytwincat-0.1.0.tar.gz", hash = "sha256:d06e45d15585e4dbed1f096a89c4e87f5f97f821fbb64844aa665c8a14dcdac8", size = 207160, upload-time = "2026-12-28T07:30:23.826Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/05/19/49718186a9289c71ada1cbb9738ad88cdbaa620d14bc370b556e223d4a6a/pytwincat-0.1.0-py3-none-any.whl", hash = "sha256:cd61eeb3e29cee1ce98982eed04c334001c4db3f68158462ae6c0f01fd437fa0", size = 58902, upload-time = "2026-12-28T07:30:22.999Z" },
 ]
 
 [[package]]
