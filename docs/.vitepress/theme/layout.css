@@ -26,8 +26,19 @@
 .VPHero .heading .text {
   max-width: none;
 }
-.VPHero .tagline{
-  white-space: nowrap;
+
+.VPHero .tagline {
+  max-width: 100%;
+}
+
+@media (max-width: 575px) {
+  .VPHome .actions{
+    justify-content: space-around;
+  }
+} 
+
+.VPHome .actions .action .VPButton {
+  width: 150px;
 }
 
 /* Below this width a table needs the room more than the page outline does. */
