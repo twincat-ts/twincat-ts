@@ -1,7 +1,13 @@
-/* Tables and code use the width a wide screen has. Text keeps a line length that reads well. */
+/* Text, tables and code share one column that uses the width a wide screen has. */
 :root {
   --vp-sidebar-width: 264px;
-  --vp-layout-max-width: 1680px;
+}
+
+/* From 1440px, VitePress centers the layout and sizes the sidebar from the space left over, which must not go negative. */
+@media (min-width: 1440px) {
+  :root {
+    --vp-layout-max-width: min(100vw, 1680px);
+  }
 }
 
 .VPDoc.VPDoc .container,
@@ -11,12 +17,6 @@
 
 .VPDoc.VPDoc.has-aside .content-container {
   max-width: 1040px;
-}
-
-.vp-doc p,
-.vp-doc li,
-.vp-doc blockquote {
-  max-width: 46rem;
 }
 
 .vp-doc table code {
